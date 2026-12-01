@@ -1,0 +1,6 @@
+/target
+/results-bench.log
+/results/figures/*.pdf
+/results/figures/*.aux
+/results/figures/*.log
+.DS_Store

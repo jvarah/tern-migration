@@ -1,0 +1,8 @@
+label,peredi,tern
+{Payment: maintainer},188.96,191.58
+{Payment: receiver},118.63,127.12
+{Payment: sender},148.74,155.70
+{Issuance: maintainer},79.54,81.09
+{Issuance: user},117.68,126.17
+{Registration: maintainer},14.20,19.43
+{Registration: user},50.44,67.92
